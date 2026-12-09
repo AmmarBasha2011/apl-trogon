@@ -1,20 +1,20 @@
 {
-  "name": "trogon",
-  "package": "trogon",
-  "version": "1.0.0",
-  "title": "مكتبة trogon — مكتبة trogon للغة APL للغة APL",
-  "description": "مكتبة trogon للغة APL. كلمات عربية للغة APL تلف حزمة trogon.",
-  "entry": "trogon_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trogon"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trogon"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trogon"
+ "name": "trogon",
+ "package": "trogon",
+ "version": "1.0.0",
+ "title": "مكتبة trogon للغة APL",
+ "description": "مكتبة trogon للغة APL. كلمات عربية للغة APL تلف حزمة trogon.",
+ "entry": "trogon_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trogon"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trogon"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trogon"
 }
